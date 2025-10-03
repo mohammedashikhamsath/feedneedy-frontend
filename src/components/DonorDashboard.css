@@ -1,0 +1,63 @@
+.dashboard-container {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.welcome-text {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #3E0808;
+}
+
+.quote {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #654f4f;
+}
+
+.action-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: center;
+}
+
+.card {
+  background: #f6f6f6;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 14px 12px 20px rgba(0,0,0,0.1);
+  width: 300px;
+}
+
+.card h3 {
+  color: #3E0808;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.card ul {
+  text-align: left;
+  font-size: 14px;
+  padding-left: 20px;
+}
+
+.card button {
+  background: #3E0808;
+  color: #fff;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: 'Kanit';
+}
+
+.map-section {
+  height: 400px;
+  width: 100%;
+}

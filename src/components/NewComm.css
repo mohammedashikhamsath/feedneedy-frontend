@@ -1,0 +1,52 @@
+.form-con3{
+    /* margin-left: 280px; */
+    border: 2px solid #5F1A1A;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    /* margin-top: 120px; */
+    padding: 20px 30px;
+    width: 600px;
+    height: auto;
+    transition: all 0.3s ease;
+    border-radius: 20px;
+    box-shadow: 0 25px 30px rgba(0,0,0,0.3);
+    margin-top: -10px;
+    background-color:#A9A4A4;
+}
+.cbut1 {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: #5F1A1A;
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.3s ease;
+}
+.cbut1:hover {
+  background-color: #601313;
+}
+.add-member-input {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+.member-list {
+  margin-top: 10px;
+  padding-left: 20px;
+  list-style-type: number;
+  color: #5F1A1A;
+  font-size: 18px;
+}
+.member-list li {
+  margin-bottom: 4px;
+}

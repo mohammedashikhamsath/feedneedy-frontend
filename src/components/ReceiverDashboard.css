@@ -1,0 +1,69 @@
+.receiver-dashboard {
+  padding: 2rem;
+  max-width: 800px;
+  margin: 3rem auto;
+  border-radius: 16px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.receiver-dashboard h2 {
+  font-size: 2rem;
+  color: #310404;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.receiver-dashboard p {
+  font-size: 1rem;
+  color: #333;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.request-button {
+  background-color: #310404;
+  color: #fff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  display: block;
+  margin: 0 auto;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.request-button:hover {
+  background-color: #310404;
+}
+
+.matches-section {
+  margin-top: 3rem;
+}
+
+.matches-section h3 {
+  font-size: 1.5rem;
+  color: #310404;
+  margin-bottom: 1rem;
+}
+
+.match-card {
+  background-color: #fff;
+  border: 1px solid #ffd1d1;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 8px rgba(255, 107, 107, 0.1);
+}
+
+.match-card strong {
+  font-size: 1.1rem;
+  color: #310404;
+}
+
+.match-card span {
+  display: block;
+  margin-top: 4px;
+  color: #555;
+}

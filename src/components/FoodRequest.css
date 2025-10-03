@@ -1,0 +1,67 @@
+.food-request {
+  border: 2px solid #310404;
+  border-radius: 16px;
+  padding: 2rem;
+  margin: 3rem auto;
+  max-width: 600px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.food-request h2 {
+  text-align: center;
+  color: #310404;
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.food-request input[type="text"],
+.food-request input[name="count"],
+.food-request input[name="restrictions"],
+.food-request input[name="timeSlot"],
+.food-request input[name="address2"],
+.food-request select {
+  width: 80%;
+  padding: 12px 16px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #310404;
+  border-radius: 8px;
+  font-size: 1rem;
+  background-color: #fff;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.food-request input:focus,
+.food-request select:focus {
+  border-color: #310404;
+  outline: none;
+  box-shadow: 0 0 8px rgba(255, 107, 107, 0.3);
+}
+
+.food-request select {
+  background-color: #fff;
+  font-weight: 500;
+}
+
+.food-request button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 1.05rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #310404;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease-in-out;
+}
+
+.food-request button:hover {
+  background-color: #310404;
+  transform: scale(1.01);
+}
+
+.food-request ::placeholder {
+  color: #310404;
+  font-weight: 500;
+}

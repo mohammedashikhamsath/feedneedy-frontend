@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit&display=swap');
+
+body{
+    margin: 0;
+    padding: 0;
+    font-family:'Kanit';
+}
+html {
+  scroll-behavior: smooth;
+}
+.nav-section{
+    display: flex;
+    justify-content: space-between;
+    margin-top: -25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background:#fff;
+}
+.nav-main{
+    display: flex;
+}
+.absolute-images{
+    position: absolute;
+    top: 0;
+    left: 100;
+    z-index: 0;
+}
+.nav-main img{
+    width: 50px;
+    height: 50px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.nav-main p{
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 24px;
+    color: #310404;
+}
+.nav-main2{
+    margin-top:33px;
+    margin-right: 40px;
+}
+.nav-main2 nav{
+    display: flex;
+    gap: 20px;
+}
+nav button{
+    background: none;
+    border: none;
+    font-family: 'kanit',sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    cursor: pointer;
+    color: #000;
+}
+nav button:hover{
+    color:#3e3d3d;
+} 
+.main{
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+    z-index: 1;
+}
+.mimg{
+    width: 600px;
+}
+.main1{
+    margin-top: 100px;
+}
+.main1 p{
+    font-weight: 600;
+    font-size: 34px;
+    line-height: 1.1;
+}
+.main1 button{
+    background-color: #310404;
+    color: #fff;
+    box-shadow: 0px 0px 8px #000;
+    font-weight: 500;
+    font-family: 'Kanit',sans-serif;
+    font-size: 28px;
+    padding: 2px 20px;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+.main2{
+    margin-top: 75px;
+}
+.r1{
+    position: absolute;
+    margin-left: 30px;
+    margin-bottom: 540px;
+    margin-right: 200px;
+    width: 40px;
+    margin-top: 60px;
+}
+.r2{
+    position: absolute;
+    margin-left: 30px;
+    margin-top: 300px;
+    margin-right: 100px;
+}
+.r3{
+    position: absolute;
+    margin-left: 110px;
+    margin-top: -0px;
+    width: 60px;
+}
+.r4{
+    position: absolute;
+    margin-left: 450px;
+    width: 50px;
+    margin-top: -50px;
+}
+.r5{
+    position: absolute;
+    margin-left: 30px;
+    margin-bottom: 40px;
+    margin-top: 150px;
+}
+.r6{
+    position: absolute;
+    margin-left: 30px;
+    margin-bottom: 40px;
+    margin-top: 430px;
+    width: 40px;
+}
+.r7{
+    position: absolute;
+    margin-left: 300px;
+    margin-bottom: 40px;
+    margin-top: 500px;
+    width: 40px;
+}
+.r8{
+    position: absolute;
+    margin-left: 500px;
+    margin-bottom: 40px;
+    margin-top: 480px;
+    width: 30px;
+}
+.img-container {
+  overflow: hidden;
+  width: 100%;
+  white-space: nowrap;
+  margin-top: 200px;
+  background-color: #4D2C20;
+  padding: 30px;
+}
+.img-slider {
+  display: inline-block;
+  animation: scroll 30s linear infinite;
+}
+.img-slider img {
+  height: 150px;
+  margin: 0 10px;
+  display: inline-block;
+}
+@keyframes scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.m3{
+    height: 170px;
+}
+.m6{
+    height: 170px;
+}
+.imp{
+    margin-top: 50px;
+}
+.imp p{
+    color: #562F1C;
+    font-weight: 400;
+    font-size: 44px;
+    text-align: center;
+}
+.impact{
+    margin-top: 50px;
+}
+.impact img{
+    height: 300px;
+    position: absolute;
+}
+.impact p{
+    color: #fff;
+    top: 100px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    font-weight: 800;
+    font-size: 74px;
+}
+.content{
+    margin-top: 250px;
+}
+.content p{
+    text-align: center;
+    color:#876767 ;
+    font-size: 34px;
+    line-height: 1.1;
+    font-weight: 400;
+}
+.tcon p span{
+    text-align: left !important;
+}
+.gcon{
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    background-color:#674435;
+    margin: 0 auto;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    width: 1260px;
+    border-radius: 30px;
+    box-shadow: 0 8px  #EDDBD4;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.gcon1{
+    display: flex;
+    justify-content: center;
+}
+.gcon1 img{
+    width: 40px;
+    height: 40px;
+    margin-top: -2.5px;
+}
+.gcon1 p{
+    color: #310404;
+    font-weight: bold;
+    font-size: 18px;
+    margin-left: 4px;
+    margin-top: -1.5px;
+}
+.foot{
+    display: flex;
+    justify-content: space-around;
+    border-top-left-radius: 60px;
+    border-top-right-radius: 60px;
+    box-shadow: 8px 0 0 #EDDBD4;
+}
+.foot a{
+    text-decoration: none;
+    color: #5C2020;
+}
+.foot p{
+    color: #5C2020;
+    font-size: 24px;
+}
+.tricon{
+    margin-top: 25px !important;
+}

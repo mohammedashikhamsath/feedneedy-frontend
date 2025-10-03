@@ -1,0 +1,64 @@
+.rec-form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #310404;
+    width: 500px;
+    margin-left: 450px;
+    border-radius: 30px;
+}
+.rec-form h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #310404;
+}
+
+.rec-form input[type="text"],
+.rec-form input[type="file"],
+.rec-form input[name="contact"],
+.rec-form input[name="address"],
+.rec-form select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 1rem;
+  border: 1px solid #310404;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.rec-form input:focus,
+.rec-form select:focus {
+  border-color: #310404;
+  outline: none;
+  box-shadow: 0 0 6px rgba(255, 107, 107, 0.3);
+}
+
+.rec-form button {
+  background-color: #310404;
+  color: white;
+  padding: 12px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: 100%;
+}
+
+.rec-form button:hover {
+  background-color: #310404;
+}
+
+.rec-form input[type="file"] {
+  padding: 10px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.rec-form button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}

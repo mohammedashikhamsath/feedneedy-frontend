@@ -1,0 +1,102 @@
+.logo-con{
+    display: flex;
+}
+.logo-con img{
+    width: 50px;
+    height: 50px;
+    margin-left: 20px;
+    margin-top: 20px;
+}
+.logo-con p{
+    margin-top: 30px;
+    font-weight: bold;
+    font-size: 24px;
+    color: #310404;
+}
+.form-con{
+    margin-left: 280px !important;
+    border: 2px solid #5F1A1A;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    /* margin-top: 120px; */
+    padding: 80px 60px;
+    width: 500px;
+    height: 300px;
+    border-radius: 20px;
+
+}
+.main-con p {
+    text-align: center;
+}
+.txt1{
+    font-weight: 500;
+    font-size: 36px;
+    margin-right: 280px;
+    color:#3E0808;
+}
+.form-con p{
+    text-align: center;
+}
+.form-con{
+    box-shadow: 0 25px 30px rgba(0,0,0,0.3);
+}
+.form-con label{
+    font-weight: 300;
+    font-size: 32px;
+    color:#3E0808;
+}
+.form-con input{
+    border: none;
+    border-bottom: 2px solid #310404;
+    outline: none;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+    background: transparent;
+    width: 300px;
+    margin-left: 80px;
+}
+form{
+    margin-bottom: 60px;
+}
+.wishbox{
+    background-color: #C9C8C8;
+    border: 1px solid #B89999;
+    border-radius: 15px;
+}
+.wishbox p{
+    font-weight: 500;
+    font-size: 24px;
+    color: #562F1C;
+}
+.wishbox-but{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-bottom: 20px;
+}
+.wishbox-but button{
+    background-color: #562F1C;
+    color: #FBF9F9;
+    font-weight: 500;
+    font-size: 20px;
+    display: flex;
+    font-family: 'Kanit';
+    border-radius: 50px;
+    padding: 2px 20px;
+    border: none;
+    cursor: pointer;
+}
+.cimg{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    right: 0;
+    top: 0;
+    background-color:#563C3C;
+    padding-left: 20px;
+}
+.cimg img{
+    width: 352px;
+}
